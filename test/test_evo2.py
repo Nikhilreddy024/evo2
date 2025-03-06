@@ -8,6 +8,8 @@ import torch.nn.functional as F
 
 from evo2 import Evo2
 
+import utils.transport
+import utils.session
 def read_prompts(input_file: Path) -> Union[List[List[str]]]:
     """Read prompts from input file."""
     promptseqs: List[str] = []
